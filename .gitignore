@@ -1,0 +1,23 @@
+# Downloaded artifacts — fetched on first run from Google Drive.
+artifacts/
+artifacts.zip
+
+# Python.
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Локальный билд-скрипт ноутбука — в основном прогоне не используется.
+_build_notebook.py
+
+# Local environments.
+.venv/
+venv/
+env/
+
+# OS / editor.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

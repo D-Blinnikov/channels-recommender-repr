@@ -1,0 +1,31 @@
+# Pinned dependencies for reproducible thesis evaluation.
+# Python 3.10+ recommended (tested on 3.12).
+
+# Core ML stack — sentence-transformers MUST be 5.3.0 (models trained on this version).
+sentence-transformers==5.3.0
+transformers==4.57.3
+torch==2.5.1
+
+# Vector store with prebuilt indexes (50k posts × 5 models).
+lancedb==0.13.0
+
+# Data / numerics.
+pandas==2.2.2
+numpy==1.26.4
+scipy>=1.11.0
+scikit-learn==1.5.1
+pyarrow>=15.0.0
+datasets>=2.18.0
+
+# Baselines.
+rank-bm25==0.2.2
+
+# Plots.
+matplotlib==3.9.2
+
+# Downloading the artifacts archive from Google Drive.
+gdown==5.2.0
+
+# Jupyter (uncomment if running outside an existing Jupyter install).
+# jupyter==1.0.0
+# ipykernel
